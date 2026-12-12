@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+build/
+*.app/
+*.zip
+*.dSYM/
+*.log
+*.xcuserstate
+.env*
+auth.json
+traffic-external.json
+rankings-v1.json
